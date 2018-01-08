@@ -1,4 +1,4 @@
-Java中volatile关键字实现原理
+http://www.jb51.net/article/116725.htm
 
 前言
 
